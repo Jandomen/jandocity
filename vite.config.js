@@ -56,4 +56,4 @@ export default defineConfig({
   optimizeDeps: {
     include: ['vue', 'pinia', '@supabase/supabase-js', 'simplex-noise'],
   },
-})
+});
